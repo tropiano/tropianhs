@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "October 2026 Earnings"
+title: "November 2026 Earnings"
 categories: diary
 tags: indie hacking
 header-image: /images/nov-report.jpg
