@@ -46,22 +46,22 @@ I have also published 2 audiobooks in November, only on Spotify. The plan is to 
 
 Let's see if I managed to break even.
 
-| Item              | Income/Expense                                   |
-| ----------------- | ------------------------------------------------ |
-| Amazon book sales | + $4448                                          |
-| Book Ads          | - $3765                                          |
-| Appliku           | - $10.00                                         |
-| Hetzner           | - $17.00                                         |
-| Grammarly         | - $14.00                                         |
-| Bookbeam          | - $15.00                                         |
-| Publisher Champ   | - $13.00                                         |
-| Bookreverb        | - $400.00                                        |
-| ARC readers       | - $115.00                                        |
-| Eleven Labs       | - $130.00                                        |
-| Canva             | - $38                                            |
-| Ideogram          | - $24                                            |
-| Claude            | - $20                                            |
-| **Total**         | <span style="color: red;"> \*\*$-113\*\* </span> |
+| Item              | Income/Expense                               |
+| ----------------- | -------------------------------------------- |
+| Amazon book sales | + $4448                                      |
+| Book Ads          | - $3765                                      |
+| Appliku           | - $10.00                                     |
+| Hetzner           | - $17.00                                     |
+| Grammarly         | - $14.00                                     |
+| Bookbeam          | - $15.00                                     |
+| Publisher Champ   | - $13.00                                     |
+| Bookreverb        | - $400.00                                    |
+| ARC readers       | - $115.00                                    |
+| Eleven Labs       | - $130.00                                    |
+| Canva             | - $38                                        |
+| Ideogram          | - $24                                        |
+| Claude            | - $20                                        |
+| **Total**         | <span style="color: red;"> **$-113** </span> |
 
 Again in the red. I think I am still spending too much for Canva. Will probably cut one seat, now that the design process can be reliably outsourced to Claude. Ideogram is still very useful for me, but I am probably not using all its monthly credits. I have added an 11Labs subscriptions, hopefully the audiobooks I published this month will start to compensate that cost.
 
